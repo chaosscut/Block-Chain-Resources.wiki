@@ -1,2 +1,2 @@
-Welcome to the Block-Chain-Resources wiki!
-test
+# Binance
+[https://www.binance.com](https://www.binance.com)
