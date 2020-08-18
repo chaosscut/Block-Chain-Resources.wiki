@@ -5,6 +5,6 @@
 [https://www.mxc.com](https://www.mxc.com)  
 [https://www.mxc.ai](https://www.mxc.ai)  
 [https://www.mxc.me](https://www.mxc.me)  
-# Bigone
+# BigONE
 [https://bigonezh.com](https://bigonezh.com)  
 [https://bigone.com](https://bigone.com)  
