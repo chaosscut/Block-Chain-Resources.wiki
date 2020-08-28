@@ -30,8 +30,9 @@ https://github.com/w3f/General-Grants-Program/blob/master/grants/accepted_grant_
 https://wiki.polkadot.network/docs/zh-CN/learn-staking
 4. 波卡官方英文电报群：
 https://telegram.me/PolkadotOfficial
-
-
+***
+挖矿和质押faq
+https://shimo.im/docs/KkqVd6CVj36YVRPv/
 ***
 节点地址：
 提名时候搜索xiaogong（2个节点地址）
