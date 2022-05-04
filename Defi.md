@@ -7,5 +7,3 @@ Pair explore: https://www.dextools.io/app/uniswap/pair-explorer/0x12d4444f96c644
  livecoinwatch:      https://www.livecoinwatch.com/price/PowerPoolConcentratedVotingPower-CVP  
  coinmarketcap:    https://coinmarketcap.com/currencies/powerpool/    
  coinecko :  https://www.coingecko.com/en/coins/concentrated-voting-power   
- CVP Token Model https://medium.com/@powerpoolcvp/understanding-powerpools-cvp-token-model-7ad36ea66999  
-￼
